@@ -243,6 +243,18 @@ QDRANT_API_KEY=your_qdrant_key
 3. Get API key from dashboard
 4. Add to `.env` as `OPENWEATHER_API_KEY`
 
+# Qdrant Configuration (Optional - uses local by default)
+1. Visit [Qdrant Cloud](https://cloud.qdrant.io)
+2. sign up and select things according to free tier
+3. make sure note down api_key and end point cloud url
+For local Qdrant (default):
+QDRANT_URL=http://localhost:6333
+QDRANT_API_KEY=  # Leave empty for local
+
+For Qdrant Cloud (enhanced performance):
+QDRANT_URL=https://your-cluster.cloud.qdrant.io:6333
+QDRANT_API_KEY=your_qdrant_cloud_api_key
+
 ---
 
 ## Output Formats
@@ -333,5 +345,6 @@ python demo.py
 
 # That's it! The system will guide you through everything else.
 ```
+
 
 **professional, fast, and impactful!**
